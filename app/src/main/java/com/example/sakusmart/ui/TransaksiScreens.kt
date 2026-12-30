@@ -9,6 +9,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -40,6 +41,7 @@ private fun TransaksiItem(t: Transaksi, onEdit: () -> Unit, onDelete: () -> Unit
                     IconButton(onClick = onEdit) { Icon(Icons.Default.Edit, "Ubah") }
                     IconButton(onClick = onDelete) { Icon(Icons.Default.Delete, "Hapus") }
                 }
+
             }
         }
     }
