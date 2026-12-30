@@ -5,7 +5,7 @@
 | 1 | Formulir register | Selesai | RegisterScreen |
 | 2 | Verifikasi login | Selesai | LoginScreen dan API |
 | 3 | Logout | Selesai | Tab Akun, sesi dihapus |
-| 4 | PIN atau biometrik | Sebagian | PIN selesai, biometrik belum |
+| 4 | PIN atau biometrik | Sebagian | PIN selesai dan kunci otomatis 2 menit setelah aplikasi ditinggalkan, biometrik belum |
 | 5 | Tambah transaksi | Selesai | Form transaksi dengan validasi |
 | 6 | Daftar transaksi terbaru di atas | Selesai | Diurutkan oleh API |
 | 7 | Ubah transaksi | Selesai | Form transaksi mode ubah |
