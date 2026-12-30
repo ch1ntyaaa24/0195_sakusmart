@@ -58,6 +58,14 @@ fun SakuSmartRoot(repo: Repository) {
     }
 
     LaunchedEffect(Unit) { repo.messages.collect { snackbar.showSnackbar(it) } }
+
+    val perluKunci by repo.kunciOtomatis.collectAsState()
+    LaunchedEffect(perluKunci) {
+        if (perluKunci) {
+            repo.kunciOtomatis.value = false
+            if (repo.session.token != null && repo.session.punyaPin) nav.resetTo("pin")
+        }
+    }
     LaunchedEffect(expired) {
         if (expired) {
             resetSemua()
