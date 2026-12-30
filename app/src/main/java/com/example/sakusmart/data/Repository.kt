@@ -10,6 +10,7 @@ import java.io.IOException
 class Repository(private val api: ApiService, val session: SessionManager) {
 
     val sessionExpired = MutableStateFlow(false)
+    val kunciOtomatis = MutableStateFlow(false)
     val messages = MutableSharedFlow<String>(extraBufferCapacity = 16)
 
     fun notify(msg: String) { messages.tryEmit(msg) }
