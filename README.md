@@ -44,3 +44,20 @@ Lihat `docs/PANDUAN_MENJALANKAN.md`.
 - `ui/`: layar dan komponen Compose, navigasi
 
 Penjelasan arsitektur ada di `docs/ARSITEKTUR.md`.
+## Progress Mingguan
+
+Linimasa berikut direkonstruksi dari riwayat git commit (tanggal sesuai riwayat asli):
+
+### Minggu 1 (25 Desember 2026 - 30 Desember 2026)
+
+- Initial commit: SakuSmart Android app (`9f865e9`)
+- feat: dashboard statistik serta CRUD transaksi dengan pencarian dan filter (`77f089b`)
+- chore: abaikan folder .idea dari pelacakan git (`412c273`)
+- docs: tambah README proyek mobile (`8a87012`)
+- docs: tambah penjelasan arsitektur MVVM (`c41a11b`)
+- docs: tambah pemetaan kebutuhan SRS ke fitur aplikasi (`861b5cd`)
+- docs: tambah panduan menjalankan aplikasi dan backend (`fc6b464`)
+- test: uji format Rupiah (`536eac8`)
+- test: uji warna status anggaran dan format tanggal (`9c55d79`)
+- test: uji parsing respons API dan peringatan anggaran (`f966774`)
+- chore: hapus ExampleUnitTest bawaan template (`d26d1f5`)
