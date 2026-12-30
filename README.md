@@ -22,7 +22,7 @@ Repositori backend: `0195_API_SakuSmart` (Node.js, Express, MySQL, JWT).
 - Kategori bawaan dan kustom
 - Anggaran bulanan per kategori dengan progres dan peringatan 80% dan 100%
 - Dashboard saldo, komposisi pengeluaran per kategori, dan tren 12 bulan
-- Ekspor laporan transaksi ke CSV
+- Ekspor laporan transaksi ke CSV dan PDF
 - Kunci otomatis: PIN diminta lagi jika aplikasi ditinggalkan lebih dari 2 menit
 
 Pemetaan lengkap ke nomor REQ di SRS ada di `docs/PEMETAAN_SRS.md`.
@@ -32,7 +32,7 @@ Pemetaan lengkap ke nomor REQ di SRS ada di `docs/PEMETAAN_SRS.md`.
 - Penyimpanan lokal Room (offline-first) dan backup cloud
 - Login biometrik
 - Notifikasi sistem lewat WorkManager (saat ini peringatan tampil sebagai pesan di layar)
-- Ekspor PDF
+- Grafik pada laporan PDF (saat ini hanya tabel)
 
 ## Cara menjalankan
 

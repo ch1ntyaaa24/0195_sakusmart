@@ -20,4 +20,4 @@
 | 16 | Filter jenis, kategori, tanggal | Selesai | Filter lanjutan |
 | 17 | Diagram per kategori | Sebagian | Batang persentase, belum pie chart |
 | 18 | Ringkasan bulanan dan ganti bulan | Selesai | Dashboard |
-| 19 | Ekspor CSV atau PDF | Sebagian | CSV selesai, PDF belum |
+| 19 | Ekspor CSV atau PDF | Selesai | CSV dan PDF (tabel transaksi, maksimal 100 transaksi terbaru) |
