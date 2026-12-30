@@ -49,11 +49,20 @@ Penjelasan arsitektur ada di `docs/ARSITEKTUR.md`.
 
 Linimasa berikut direkonstruksi dari riwayat git commit (tanggal sesuai riwayat asli):
 
-### Minggu 1 (25 Desember 2026 - 30 Desember 2026)
+## Minggu 1 ( 15 Desember 2026 - 22 Desember 2026)
+- Membuat Backend
+- Melanjutkan pengerjaan Backend
+- Memperbaiki File Backend yang error
+- Memastikan File yang masih error dan memindahkan lokasi folder
+- menyiapkan struktur database MySQL bagi backend SakuSmart
+- menguji API backend SakuSmart (sakusmart-be) secara langsung dari terminal setelah server berjalan di http://localhost:3000
+- memastikan database MySQL sakusmart sudah ada dan backend Node.js (sakusmart-be) benar-benar bisa terhubung ke database sebelum menjalankan API atau aplikasinya.
+- skenario untuk pengujian menyeluruh (end-to-end smoke/integration test) untuk backend SakuSmart
+
+### Minggu 2 (25 Desember 2026 - 30 Desember 2026)
 
 - Initial commit: SakuSmart Android app (`9f865e9`)
 - feat: dashboard statistik serta CRUD transaksi dengan pencarian dan filter (`77f089b`)
-- chore: abaikan folder .idea dari pelacakan git (`412c273`)
 - docs: tambah README proyek mobile (`8a87012`)
 - docs: tambah penjelasan arsitektur MVVM (`c41a11b`)
 - docs: tambah pemetaan kebutuhan SRS ke fitur aplikasi (`861b5cd`)
@@ -61,4 +70,4 @@ Linimasa berikut direkonstruksi dari riwayat git commit (tanggal sesuai riwayat 
 - test: uji format Rupiah (`536eac8`)
 - test: uji warna status anggaran dan format tanggal (`9c55d79`)
 - test: uji parsing respons API dan peringatan anggaran (`f966774`)
-- chore: hapus ExampleUnitTest bawaan template (`d26d1f5`)
+
