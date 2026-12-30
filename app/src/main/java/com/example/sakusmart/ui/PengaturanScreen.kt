@@ -72,6 +72,10 @@ fun PengaturanScreen(vm: AuthViewModel, onLogout: () -> Unit) {
             onClick = { vm.exportCsv { bytes -> simpanCsv(context, bytes) } },
             modifier = Modifier.fillMaxWidth()
         ) { Text("Ekspor transaksi ke CSV") }
+        OutlinedButton(
+            onClick = { vm.exportPdf { data -> buatPdfLaporan(context, data) } },
+            modifier = Modifier.fillMaxWidth()
+        ) { Text("Ekspor transaksi ke PDF") }
 
         Spacer(Modifier.height(16.dp))
         Button(
