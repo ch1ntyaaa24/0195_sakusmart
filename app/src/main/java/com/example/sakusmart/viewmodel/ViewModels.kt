@@ -57,6 +57,23 @@ class AuthViewModel(private val repo: Repository) : ViewModel() {
 
     fun logout() { repo.logout() }
 
+    fun exportPdf(buat: (List<Transaksi>) -> String) {
+        viewModelScope.launch {
+            repo.transaksi(null, null, null, null, null)
+                .onSuccess { res ->
+                    val data = res.data ?: emptyList()
+                    if (data.isEmpty()) {
+                        repo.notify("Belum ada transaksi untuk diekspor")
+                        return@onSuccess
+                    }
+                    runCatching { withContext(Dispatchers.IO) { buat(data) } }
+                        .onSuccess { repo.notify("Laporan PDF tersimpan di $it") }
+                        .onFailure { repo.notify("Gagal membuat PDF: ${it.message}") }
+                }
+                .onFailure { repo.notify(it.message ?: "Gagal memuat transaksi") }
+        }
+    }
+
     fun exportCsv(simpan: (ByteArray) -> String) {
         viewModelScope.launch {
             repo.exportCsv()
